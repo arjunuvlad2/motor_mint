@@ -1,0 +1,170 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dark background -->
+    <rect id="bg" width="512" height="512" fill="#0a0a0a"/>
+    
+    <!-- Cyan to Purple Gradient -->
+    <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DE3FF" />
+      <stop offset="30%" stop-color="#5B9FFF" />
+      <stop offset="60%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    
+    <!-- Strong Neon Glow Filter -->
+    <filter id="neonGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Extra Strong Glow for Lights -->
+    <filter id="strongGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Dark Background -->
+  <rect width="512" height="512" fill="#0a0a0a"/>
+  
+  <!-- Car Body Outline -->
+  <g filter="url(#neonGlow)">
+    <!-- Main Car Body -->
+    <path
+      d="M80 320 
+         L120 320 
+         L140 260 
+         L180 240 
+         L220 220 
+         L300 210 
+         L380 220 
+         L420 240 
+         L440 260 
+         L460 320 
+         L480 320"
+      stroke="url(#neonGradient)"
+      stroke-width="12"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+    
+    <!-- Car Roof Line -->
+    <path
+      d="M160 260 L240 250 L360 250 L420 260"
+      stroke="url(#neonGradient)"
+      stroke-width="8"
+      stroke-linecap="round"
+      fill="none"
+    />
+    
+    <!-- Front Windshield -->
+    <path
+      d="M180 240 L240 250 L240 280 L180 280 Z"
+      stroke="url(#neonGradient)"
+      stroke-width="6"
+      fill="none"
+    />
+    
+    <!-- Rear Windshield -->
+    <path
+      d="M360 250 L420 240 L420 280 L360 280 Z"
+      stroke="url(#neonGradient)"
+      stroke-width="6"
+      fill="none"
+    />
+    
+    <!-- Front Wheel -->
+    <circle
+      cx="200"
+      cy="340"
+      r="35"
+      stroke="url(#neonGradient)"
+      stroke-width="10"
+      fill="none"
+    />
+    <circle
+      cx="200"
+      cy="340"
+      r="18"
+      fill="url(#neonGradient)"
+    />
+    <!-- Wheel Spokes -->
+    <line x1="200" y1="305" x2="200" y2="375" stroke="url(#neonGradient)" stroke-width="4"/>
+    <line x1="165" y1="340" x2="235" y2="340" stroke="url(#neonGradient)" stroke-width="4"/>
+    
+    <!-- Rear Wheel -->
+    <circle
+      cx="380"
+      cy="340"
+      r="35"
+      stroke="url(#neonGradient)"
+      stroke-width="10"
+      fill="none"
+    />
+    <circle
+      cx="380"
+      cy="340"
+      r="18"
+      fill="url(#neonGradient)"
+    />
+    <!-- Wheel Spokes -->
+    <line x1="380" y1="305" x2="380" y2="375" stroke="url(#neonGradient)" stroke-width="4"/>
+    <line x1="345" y1="340" x2="415" y2="340" stroke="url(#neonGradient)" stroke-width="4"/>
+    
+    <!-- Front Bumper Detail -->
+    <path
+      d="M80 320 L100 320 L120 300 L140 280"
+      stroke="url(#neonGradient)"
+      stroke-width="6"
+      stroke-linecap="round"
+      fill="none"
+    />
+    
+    <!-- Rear Bumper Detail -->
+    <path
+      d="M440 280 L460 300 L480 320 L500 320"
+      stroke="url(#neonGradient)"
+      stroke-width="6"
+      stroke-linecap="round"
+      fill="none"
+    />
+    
+    <!-- Headlight (Cyan) -->
+    <ellipse
+      cx="90"
+      cy="310"
+      rx="12"
+      ry="8"
+      fill="#2DE3FF"
+      filter="url(#strongGlow)"
+    />
+    
+    <!-- Taillight (Purple) -->
+    <ellipse
+      cx="490"
+      cy="310"
+      rx="10"
+      ry="7"
+      fill="#A855F7"
+      filter="url(#strongGlow)"
+    />
+    
+    <!-- Side Mirror -->
+    <path
+      d="M240 250 L250 240 L250 260 L240 260 Z"
+      stroke="url(#neonGradient)"
+      stroke-width="4"
+      fill="none"
+    />
+  </g>
+</svg>
